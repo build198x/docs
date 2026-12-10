@@ -109,7 +109,7 @@ way. A table cannot say either.
 Emu198x's `format-sinclair-zx-spectrum-bas` and `format-commodore-c64-bas` move
 to Format198x as `format198x-sinclair-zx-spectrum-bas` and
 `format198x-commodore-c64-bas`. This is the umbrella rule in
-`decisions/formats-graduate-to-their-own-projects.md`: Build198x is a consumer
+the decision *A format graduates out of the project that first needed it* (private): Build198x is a consumer
 that is not the producer.
 
 - Each crate then gains `list()`, the positioned token stream, and (Spectrum)

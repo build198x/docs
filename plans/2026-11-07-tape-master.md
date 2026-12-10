@@ -2,7 +2,7 @@
 
 **Goal:** Master a ZX Spectrum distribution tape (an auto-running BASIC loader, a SCREEN$ loading screen and the program's CODE) in one deterministic step. Today the curriculum builds that tape by joining files with `cat`.
 
-**Issue:** build198x/build198x#60. **Decision:** `build198x/decisions/demand-gate-tape-master.md`, amended in Task 6. **Umbrella:** `decisions/tape-framing-vs-mastering.md` (Build198x owns composed tapes).
+**Issue:** build198x/build198x#60. **Decision:** `build198x/decisions/demand-gate-tape-master.md`, amended in Task 6. **Umbrella:** the decision *Tape framing vs tape mastering: the seam runs through the tape, not around it* (private) (Build198x owns composed tapes).
 
 **Agreed design (2026-11-07):**
 

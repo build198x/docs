@@ -22,6 +22,6 @@ before it is built, and the record of decisions once it is. Current:
 
 ## Not here
 
-- Binding umbrella scope: `198x/decisions/build198x-build-tools.md`.
+- Binding umbrella scope: the umbrella decision *Build198x is a sibling: the build-tools pipeline (asset conversion, packing, media mastering)* (private).
 - Hardware facts: the umbrella `reference/` library.
 - Emulator behaviour: `Emu198x/emu198x/`.
