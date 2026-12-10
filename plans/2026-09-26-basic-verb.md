@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Crate names: `format198x-sinclair-zx-spectrum-bas`, `format198x-commodore-c64-bas` (umbrella `decisions/crate-naming.md`). They depend on nothing, the licence is `GPL-2.0-or-later`, and edition and lints come from the workspace.
+- Crate names: `format198x-sinclair-zx-spectrum-bas`, `format198x-commodore-c64-bas` (the umbrella decision *Published crates carry their org as a prefix* (private)). They depend on nothing, the licence is `GPL-2.0-or-later`, and edition and lints come from the workspace.
 - Machine ids: `sinclair-zx-spectrum`, `commodore-c64`, the ids `mediaspec198x` already uses.
 - Output extensions: `.tap` (Spectrum) and `.prg` (C64). A mismatch is an error.
 - Errors name the source line (`in.bas:12: …`), exit non-zero, and write nothing.
@@ -66,7 +66,7 @@ cp $E/format-commodore-c64-bas/src/*.rs crates/format198x-commodore-c64-bas/src/
 ```toml
 # The ZX Spectrum BASIC tokeniser: numbered text listings to the bytes the ROM
 # stores. Graduated from emu198x once Build198x needed to write BASIC tapes
-# (umbrella decisions/formats-graduate-to-their-own-projects.md).
+# (the umbrella decision *A format graduates out of the project that first needed it* (private)).
 [package]
 name = "format198x-sinclair-zx-spectrum-bas"
 description = "ZX Spectrum BASIC — tokenise numbered text listings into stored program bytes, and list them as the ROM does."
@@ -85,7 +85,7 @@ workspace = true
 ```toml
 # Commodore 64 BASIC V2: numbered text listings to a PRG loading at $0801.
 # Graduated from emu198x once Build198x needed to write BASIC programs
-# (umbrella decisions/formats-graduate-to-their-own-projects.md).
+# (the umbrella decision *A format graduates out of the project that first needed it* (private)).
 [package]
 name = "format198x-commodore-c64-bas"
 description = "Commodore 64 BASIC V2 — tokenise numbered text listings into a PRG, and list them as the machine does."
