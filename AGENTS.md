@@ -2,7 +2,7 @@
 
 > Read [`PRINCIPLES.md`](PRINCIPLES.md) first. [`MANIFESTO.md`](MANIFESTO.md) is why the project exists.
 
-Documentation repo for Build198x. Part of the `build198x` org container; see [`../AGENTS.md`](../AGENTS.md) for org layout and the umbrella's project context (private; not part of this repository) for the 198x umbrella.
+Documentation repo for Build198x. Part of the `build198x` org container; see [`../AGENTS.md`](../AGENTS.md) for org layout and the 198x family's shared project context (private; not part of this repository) for the 198x family as a whole.
 
 Build198x is active. The flagship workspace is `../build198x/`; this repo holds design notes and documentation that are not specific to one crate.
 
@@ -15,6 +15,6 @@ Build198x is active. The flagship workspace is `../build198x/`; this repo holds 
 
 ## Not here
 
-- Binding umbrella scope: the umbrella's decision *Build198x is a sibling — the build-tools pipeline (asset conversion, packing, media mastering)* (private; not part of this repository).
+- Binding family-wide scope: the 198x family's decision *Build198x is a sibling — the build-tools pipeline (asset conversion, packing, media mastering)* (private; not part of this repository).
 - The inherited output-format model: [`../../Asm198x/asm198x/decisions/assemble-io-model.md`](../../Asm198x/asm198x/decisions/assemble-io-model.md).
 - Hardware facts: the project's private reference library, which is never cited by path; cite the published source by name (title, publisher or author, year, page or section).
